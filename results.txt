@@ -1,0 +1,5 @@
+120,000 rows | k=100 | seed=3530 | trials=5
+Merge sort: 316.01 ms median
+Bounded heap: 7.81 ms median
+Both results match the reference ranking.
+Leading rows (ID, score): [(2579, 10000), (8731, 10000), (11604, 10000), (13090, 10000), (13516, 10000)]
